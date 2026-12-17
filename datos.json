@@ -1,0 +1,986 @@
+{
+  "event": {
+    "name": "XVII Torneo de Baloncesto 3×3",
+    "date": "2026-12-19",
+    "town": "Buñuel"
+  },
+  "updated": "2026-12-16T22:25:04.007Z",
+  "teams": [
+    {
+      "name": "Los Multiclásicos",
+      "town": "Cortes",
+      "cat": "Benjamín masculino"
+    },
+    {
+      "name": "Los Pitufos",
+      "town": "Cortes",
+      "cat": "Benjamín masculino"
+    },
+    {
+      "name": "Los Chilanos",
+      "town": "Cortes",
+      "cat": "Benjamín masculino"
+    },
+    {
+      "name": "Narutos Ardientes",
+      "town": "Cortes",
+      "cat": "Benjamín masculino"
+    },
+    {
+      "name": "Los Montañeros",
+      "town": "Cortes",
+      "cat": "Benjamín masculino"
+    },
+    {
+      "name": "Las Kebabs",
+      "town": "Cortes",
+      "cat": "Benjamín femenino"
+    },
+    {
+      "name": "Las Estrellas",
+      "town": "Cortes",
+      "cat": "Benjamín femenino"
+    },
+    {
+      "name": "Las Cebolletas",
+      "town": "Cortes",
+      "cat": "Benjamín femenino"
+    },
+    {
+      "name": "Las Payasitas",
+      "town": "Cortes",
+      "cat": "Benjamín femenino"
+    },
+    {
+      "name": "Las Tigresas",
+      "town": "Cortes",
+      "cat": "Benjamín femenino"
+    },
+    {
+      "name": "Los Toreros",
+      "town": "Cortes",
+      "cat": "Alevín masculino"
+    },
+    {
+      "name": "Minecraft",
+      "town": "Cortes",
+      "cat": "Alevín masculino"
+    },
+    {
+      "name": "Street Captains",
+      "town": "Cortes",
+      "cat": "Alevín masculino"
+    },
+    {
+      "name": "Doritos Explosivos",
+      "town": "Cortes",
+      "cat": "Alevín femenino"
+    },
+    {
+      "name": "Las Papas Fritas",
+      "town": "Cortes",
+      "cat": "Alevín femenino"
+    },
+    {
+      "name": "La Tribbu",
+      "town": "Ablitas",
+      "cat": "Benjamín masculino"
+    },
+    {
+      "name": "Ablitas City",
+      "town": "Ablitas",
+      "cat": "Alevín masculino"
+    },
+    {
+      "name": "Los Rompecanastas",
+      "town": "Ablitas",
+      "cat": "Alevín masculino"
+    },
+    {
+      "name": "Las Imparables",
+      "town": "Ablitas",
+      "cat": "Alevín femenino"
+    },
+    {
+      "name": "Ablitas Queens",
+      "town": "Ablitas",
+      "cat": "Alevín femenino"
+    },
+    {
+      "name": "Los Murchancraks",
+      "town": "Murchante",
+      "cat": "Benjamín masculino"
+    },
+    {
+      "name": "Los Megamurchantinos",
+      "town": "Murchante",
+      "cat": "Benjamín masculino"
+    },
+    {
+      "name": "Las Murchantop",
+      "town": "Murchante",
+      "cat": "Alevín femenino"
+    },
+    {
+      "name": "Los Super Crack",
+      "town": "Buñuel",
+      "cat": "Benjamín masculino"
+    },
+    {
+      "name": "Fustibuñueleras",
+      "town": "Buñuel–Fustiñana",
+      "cat": "Benjamín femenino"
+    },
+    {
+      "name": "Los Patosos Pro",
+      "town": "Buñuel",
+      "cat": "Alevín masculino"
+    },
+    {
+      "name": "Los Locos del Aro",
+      "town": "Buñuel",
+      "cat": "Alevín masculino"
+    },
+    {
+      "name": "Buñusti Power",
+      "town": "Buñuel–Fustiñana",
+      "cat": "Alevín femenino"
+    },
+    {
+      "name": "Buñueleras Basket",
+      "town": "Buñuel",
+      "cat": "Alevín femenino"
+    },
+    {
+      "name": "Los Minicrack",
+      "town": "Buñuel",
+      "cat": "Prebenjamín mixto"
+    },
+    {
+      "name": "Los Canastones",
+      "town": "Buñuel",
+      "cat": "Prebenjamín mixto"
+    },
+    {
+      "name": "Fusticaña",
+      "town": "Fustiñana",
+      "cat": "Alevín masculino"
+    }
+  ],
+  "groups": {
+    "Benjamín masculino": [
+      [
+        15,
+        1,
+        4
+      ],
+      [
+        23,
+        2,
+        20
+      ],
+      [
+        0,
+        3,
+        21
+      ]
+    ],
+    "Benjamín femenino": [
+      [
+        24,
+        6,
+        8
+      ],
+      [
+        5,
+        7,
+        9
+      ]
+    ],
+    "Alevín masculino": [
+      [
+        16,
+        25,
+        10,
+        12
+      ],
+      [
+        17,
+        26,
+        11,
+        31
+      ]
+    ],
+    "Alevín femenino": [
+      [
+        18,
+        28,
+        13,
+        22
+      ],
+      [
+        19,
+        27,
+        14
+      ]
+    ],
+    "Prebenjamín mixto": [
+      [
+        29,
+        30
+      ]
+    ]
+  },
+  "matches": [
+    {
+      "cat": "Benjamín masculino",
+      "field": 1,
+      "phase": "Grupo B",
+      "a": 23,
+      "b": 20,
+      "slot": 540,
+      "r": null
+    },
+    {
+      "cat": "Benjamín femenino",
+      "field": 2,
+      "phase": "Grupo A",
+      "a": 24,
+      "b": 6,
+      "slot": 540,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 3,
+      "phase": "Grupo B",
+      "a": 17,
+      "b": 26,
+      "slot": 540,
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 4,
+      "phase": "Grupo A",
+      "a": 18,
+      "b": 13,
+      "slot": 540,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 3,
+      "phase": "Grupo A",
+      "a": 16,
+      "b": 25,
+      "slot": 555,
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 4,
+      "phase": "Grupo A",
+      "a": 28,
+      "b": 22,
+      "slot": 555,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 1,
+      "phase": "Grupo A",
+      "a": 10,
+      "b": 12,
+      "slot": 555,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 2,
+      "phase": "Grupo B",
+      "a": 11,
+      "b": 31,
+      "slot": 555,
+      "r": null
+    },
+    {
+      "cat": "Benjamín masculino",
+      "field": 1,
+      "phase": "Grupo C",
+      "a": 0,
+      "b": 3,
+      "slot": 570,
+      "r": null
+    },
+    {
+      "cat": "Benjamín masculino",
+      "field": 2,
+      "phase": "Grupo A",
+      "a": 1,
+      "b": 4,
+      "slot": 570,
+      "r": null
+    },
+    {
+      "cat": "Benjamín masculino",
+      "field": 3,
+      "phase": "Grupo B",
+      "a": 23,
+      "b": 2,
+      "slot": 570,
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 4,
+      "phase": "Grupo B",
+      "a": 19,
+      "b": 27,
+      "slot": 570,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 3,
+      "phase": "Grupo B",
+      "a": 26,
+      "b": 31,
+      "slot": 585,
+      "r": null
+    },
+    {
+      "cat": "Benjamín femenino",
+      "field": 2,
+      "phase": "Grupo B",
+      "a": 7,
+      "b": 9,
+      "slot": 585,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 1,
+      "phase": "Grupo A",
+      "a": 16,
+      "b": 10,
+      "slot": 585,
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 4,
+      "phase": "Grupo A",
+      "a": 13,
+      "b": 22,
+      "slot": 585,
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 4,
+      "phase": "Grupo A",
+      "a": 18,
+      "b": 28,
+      "slot": 600,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 3,
+      "phase": "Grupo B",
+      "a": 17,
+      "b": 11,
+      "slot": 600,
+      "r": null
+    },
+    {
+      "cat": "Benjamín masculino",
+      "field": 1,
+      "phase": "Grupo C",
+      "a": 0,
+      "b": 21,
+      "slot": 600,
+      "r": null
+    },
+    {
+      "cat": "Benjamín femenino",
+      "field": 2,
+      "phase": "Grupo A",
+      "a": 24,
+      "b": 8,
+      "slot": 600,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 3,
+      "phase": "Grupo A",
+      "a": 25,
+      "b": 10,
+      "slot": 615,
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 4,
+      "phase": "Grupo B",
+      "a": 27,
+      "b": 14,
+      "slot": 615,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 1,
+      "phase": "Grupo A",
+      "a": 16,
+      "b": 12,
+      "slot": 615,
+      "r": null
+    },
+    {
+      "cat": "Benjamín femenino",
+      "field": 2,
+      "phase": "Grupo B",
+      "a": 5,
+      "b": 7,
+      "slot": 615,
+      "r": null
+    },
+    {
+      "cat": "Benjamín masculino",
+      "field": 1,
+      "phase": "Grupo C",
+      "a": 3,
+      "b": 21,
+      "slot": 630,
+      "r": null
+    },
+    {
+      "cat": "Benjamín masculino",
+      "field": 2,
+      "phase": "Grupo A",
+      "a": 15,
+      "b": 1,
+      "slot": 630,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 3,
+      "phase": "Grupo B",
+      "a": 17,
+      "b": 31,
+      "slot": 630,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 4,
+      "phase": "Grupo B",
+      "a": 26,
+      "b": 11,
+      "slot": 630,
+      "r": null
+    },
+    {
+      "cat": "Prebenjamín mixto",
+      "field": 4,
+      "phase": "Exhibición",
+      "a": 29,
+      "b": 30,
+      "slot": 645,
+      "r": null
+    },
+    {
+      "cat": "Benjamín masculino",
+      "field": 1,
+      "phase": "Grupo B",
+      "a": 2,
+      "b": 20,
+      "slot": 645,
+      "r": null
+    },
+    {
+      "cat": "Benjamín femenino",
+      "field": 2,
+      "phase": "Grupo B",
+      "a": 5,
+      "b": 9,
+      "slot": 645,
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 3,
+      "phase": "Grupo B",
+      "a": 19,
+      "b": 14,
+      "slot": 645,
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 3,
+      "phase": "Grupo A",
+      "a": 25,
+      "b": 12,
+      "slot": 660,
+      "r": null
+    },
+    {
+      "cat": "Benjamín femenino",
+      "field": 2,
+      "phase": "Grupo A",
+      "a": 6,
+      "b": 8,
+      "slot": 660,
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 4,
+      "phase": "Grupo A",
+      "a": 28,
+      "b": 13,
+      "slot": 660,
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 1,
+      "phase": "Grupo A",
+      "a": 18,
+      "b": 22,
+      "slot": 660,
+      "r": null
+    },
+    {
+      "cat": "Benjamín masculino",
+      "field": 1,
+      "phase": "Grupo A",
+      "a": 15,
+      "b": 4,
+      "slot": 675,
+      "r": null
+    },
+    {
+      "cat": "Benjamín masculino",
+      "field": 1,
+      "phase": "Semifinal 1",
+      "a": null,
+      "b": null,
+      "slot": 720,
+      "x": "1.º A",
+      "y": "1.º B",
+      "r": null
+    },
+    {
+      "cat": "Benjamín masculino",
+      "field": 1,
+      "phase": "Semifinal 2",
+      "a": null,
+      "b": null,
+      "slot": 735,
+      "x": "1.º C",
+      "y": "Mejor 2.º",
+      "r": null
+    },
+    {
+      "cat": "Benjamín masculino",
+      "field": 1,
+      "phase": "Final",
+      "a": null,
+      "b": null,
+      "slot": 765,
+      "x": "Ganador semifinal 1",
+      "y": "Ganador semifinal 2",
+      "r": null
+    },
+    {
+      "cat": "Benjamín femenino",
+      "field": 2,
+      "phase": "Semifinal 1",
+      "a": null,
+      "b": null,
+      "slot": 720,
+      "x": "1.º A",
+      "y": "2.º B",
+      "r": null
+    },
+    {
+      "cat": "Benjamín femenino",
+      "field": 2,
+      "phase": "Semifinal 2",
+      "a": null,
+      "b": null,
+      "slot": 735,
+      "x": "1.º B",
+      "y": "2.º A",
+      "r": null
+    },
+    {
+      "cat": "Benjamín femenino",
+      "field": 2,
+      "phase": "Final",
+      "a": null,
+      "b": null,
+      "slot": 765,
+      "x": "Ganador semifinal 1",
+      "y": "Ganador semifinal 2",
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 3,
+      "phase": "Semifinal 1",
+      "a": null,
+      "b": null,
+      "slot": 720,
+      "x": "1.º A",
+      "y": "2.º B",
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 3,
+      "phase": "Semifinal 2",
+      "a": null,
+      "b": null,
+      "slot": 735,
+      "x": "1.º B",
+      "y": "2.º A",
+      "r": null
+    },
+    {
+      "cat": "Alevín masculino",
+      "field": 3,
+      "phase": "Final",
+      "a": null,
+      "b": null,
+      "slot": 765,
+      "x": "Ganador semifinal 1",
+      "y": "Ganador semifinal 2",
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 4,
+      "phase": "Semifinal 1",
+      "a": null,
+      "b": null,
+      "slot": 720,
+      "x": "1.º A",
+      "y": "2.º B",
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 4,
+      "phase": "Semifinal 2",
+      "a": null,
+      "b": null,
+      "slot": 735,
+      "x": "1.º B",
+      "y": "2.º A",
+      "r": null
+    },
+    {
+      "cat": "Alevín femenino",
+      "field": 4,
+      "phase": "Final",
+      "a": null,
+      "b": null,
+      "slot": 765,
+      "x": "Ganador semifinal 1",
+      "y": "Ganador semifinal 2",
+      "r": null
+    }
+  ],
+  "standings": [
+    {
+      "cat": "Benjamín masculino",
+      "j": 0,
+      "rows": [
+        {
+          "i": 15,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 1,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 4,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        }
+      ],
+      "ready": false,
+      "tied": false
+    },
+    {
+      "cat": "Benjamín masculino",
+      "j": 1,
+      "rows": [
+        {
+          "i": 23,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 2,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 20,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        }
+      ],
+      "ready": false,
+      "tied": false
+    },
+    {
+      "cat": "Benjamín masculino",
+      "j": 2,
+      "rows": [
+        {
+          "i": 0,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 3,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 21,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        }
+      ],
+      "ready": false,
+      "tied": false
+    },
+    {
+      "cat": "Benjamín femenino",
+      "j": 0,
+      "rows": [
+        {
+          "i": 24,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 6,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 8,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        }
+      ],
+      "ready": false,
+      "tied": false
+    },
+    {
+      "cat": "Benjamín femenino",
+      "j": 1,
+      "rows": [
+        {
+          "i": 5,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 7,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 9,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        }
+      ],
+      "ready": false,
+      "tied": false
+    },
+    {
+      "cat": "Alevín masculino",
+      "j": 0,
+      "rows": [
+        {
+          "i": 16,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 25,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 10,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 12,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        }
+      ],
+      "ready": false,
+      "tied": false
+    },
+    {
+      "cat": "Alevín masculino",
+      "j": 1,
+      "rows": [
+        {
+          "i": 17,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 26,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 11,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 31,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        }
+      ],
+      "ready": false,
+      "tied": false
+    },
+    {
+      "cat": "Alevín femenino",
+      "j": 0,
+      "rows": [
+        {
+          "i": 18,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 28,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 13,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 22,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        }
+      ],
+      "ready": false,
+      "tied": false
+    },
+    {
+      "cat": "Alevín femenino",
+      "j": 1,
+      "rows": [
+        {
+          "i": 19,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 27,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        },
+        {
+          "i": 14,
+          "p": 0,
+          "w": 0,
+          "f": 0,
+          "c": 0
+        }
+      ],
+      "ready": false,
+      "tied": false
+    }
+  ],
+  "seconds": []
+}
