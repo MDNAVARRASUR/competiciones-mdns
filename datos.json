@@ -4,7 +4,7 @@
     "date": "2026-12-19",
     "town": "Buñuel"
   },
-  "updated": "2026-12-18T07:44:16.870Z",
+  "updated": "2026-12-18T13:32:02.288Z",
   "teams": [
     {
       "name": "Los Multiclásicos",
@@ -85,11 +85,6 @@
       "name": "La Tribbu",
       "town": "Ablitas",
       "cat": "Benjamín masculino"
-    },
-    {
-      "name": "Ablitas City",
-      "town": "Ablitas",
-      "cat": "Alevín masculino"
     },
     {
       "name": "Los Rompecanastas",
@@ -175,19 +170,19 @@
         4
       ],
       [
-        23,
+        22,
         2,
-        20
+        19
       ],
       [
         0,
         3,
-        21
+        20
       ]
     ],
     "Benjamín femenino": [
       [
-        24,
+        23,
         6,
         8
       ],
@@ -199,35 +194,34 @@
     ],
     "Alevín masculino": [
       [
-        16,
-        25,
+        24,
         10,
         12
       ],
       [
-        17,
-        26,
+        16,
+        25,
         11,
-        31
+        30
       ]
     ],
     "Alevín femenino": [
       [
-        18,
-        28,
+        17,
+        27,
         13,
-        22
+        21
       ],
       [
-        19,
-        27,
+        18,
+        26,
         14
       ]
     ],
     "Prebenjamín mixto": [
       [
-        29,
-        30
+        28,
+        29
       ]
     ]
   },
@@ -236,8 +230,8 @@
       "cat": "Benjamín masculino",
       "field": 1,
       "phase": "Grupo B",
-      "a": 23,
-      "b": 20,
+      "a": 22,
+      "b": 19,
       "slot": 540,
       "r": null
     },
@@ -245,7 +239,7 @@
       "cat": "Benjamín femenino",
       "field": 2,
       "phase": "Grupo A",
-      "a": 24,
+      "a": 23,
       "b": 6,
       "slot": 540,
       "r": null
@@ -254,8 +248,8 @@
       "cat": "Alevín masculino",
       "field": 3,
       "phase": "Grupo B",
-      "a": 17,
-      "b": 26,
+      "a": 16,
+      "b": 25,
       "slot": 540,
       "r": null
     },
@@ -263,26 +257,17 @@
       "cat": "Alevín femenino",
       "field": 4,
       "phase": "Grupo A",
-      "a": 18,
+      "a": 17,
       "b": 13,
       "slot": 540,
       "r": null
     },
     {
-      "cat": "Alevín masculino",
-      "field": 3,
-      "phase": "Grupo A",
-      "a": 16,
-      "b": 25,
-      "slot": 555,
-      "r": null
-    },
-    {
       "cat": "Alevín femenino",
       "field": 4,
       "phase": "Grupo A",
-      "a": 28,
-      "b": 22,
+      "a": 27,
+      "b": 21,
       "slot": 555,
       "r": null
     },
@@ -300,7 +285,7 @@
       "field": 2,
       "phase": "Grupo B",
       "a": 11,
-      "b": 31,
+      "b": 30,
       "slot": 555,
       "r": null
     },
@@ -326,7 +311,7 @@
       "cat": "Benjamín masculino",
       "field": 3,
       "phase": "Grupo B",
-      "a": 23,
+      "a": 22,
       "b": 2,
       "slot": 570,
       "r": null
@@ -335,8 +320,8 @@
       "cat": "Alevín femenino",
       "field": 4,
       "phase": "Grupo B",
-      "a": 19,
-      "b": 27,
+      "a": 18,
+      "b": 26,
       "slot": 570,
       "r": null
     },
@@ -344,8 +329,8 @@
       "cat": "Alevín masculino",
       "field": 3,
       "phase": "Grupo B",
-      "a": 26,
-      "b": 31,
+      "a": 25,
+      "b": 30,
       "slot": 585,
       "r": null
     },
@@ -359,20 +344,11 @@
       "r": null
     },
     {
-      "cat": "Alevín masculino",
-      "field": 1,
-      "phase": "Grupo A",
-      "a": 16,
-      "b": 10,
-      "slot": 585,
-      "r": null
-    },
-    {
       "cat": "Alevín femenino",
       "field": 4,
       "phase": "Grupo A",
       "a": 13,
-      "b": 22,
+      "b": 21,
       "slot": 585,
       "r": null
     },
@@ -380,8 +356,8 @@
       "cat": "Alevín femenino",
       "field": 4,
       "phase": "Grupo A",
-      "a": 18,
-      "b": 28,
+      "a": 17,
+      "b": 27,
       "slot": 600,
       "r": null
     },
@@ -389,7 +365,7 @@
       "cat": "Alevín masculino",
       "field": 3,
       "phase": "Grupo B",
-      "a": 17,
+      "a": 16,
       "b": 11,
       "slot": 600,
       "r": null
@@ -399,7 +375,7 @@
       "field": 1,
       "phase": "Grupo C",
       "a": 0,
-      "b": 21,
+      "b": 20,
       "slot": 600,
       "r": null
     },
@@ -407,7 +383,7 @@
       "cat": "Benjamín femenino",
       "field": 2,
       "phase": "Grupo A",
-      "a": 24,
+      "a": 23,
       "b": 8,
       "slot": 600,
       "r": null
@@ -416,7 +392,7 @@
       "cat": "Alevín masculino",
       "field": 3,
       "phase": "Grupo A",
-      "a": 25,
+      "a": 24,
       "b": 10,
       "slot": 615,
       "r": null
@@ -425,17 +401,8 @@
       "cat": "Alevín femenino",
       "field": 4,
       "phase": "Grupo B",
-      "a": 27,
+      "a": 26,
       "b": 14,
-      "slot": 615,
-      "r": null
-    },
-    {
-      "cat": "Alevín masculino",
-      "field": 1,
-      "phase": "Grupo A",
-      "a": 16,
-      "b": 12,
       "slot": 615,
       "r": null
     },
@@ -453,7 +420,7 @@
       "field": 1,
       "phase": "Grupo C",
       "a": 3,
-      "b": 21,
+      "b": 20,
       "slot": 630,
       "r": null
     },
@@ -470,8 +437,8 @@
       "cat": "Alevín masculino",
       "field": 3,
       "phase": "Grupo B",
-      "a": 17,
-      "b": 31,
+      "a": 16,
+      "b": 30,
       "slot": 630,
       "r": null
     },
@@ -479,7 +446,7 @@
       "cat": "Alevín masculino",
       "field": 4,
       "phase": "Grupo B",
-      "a": 26,
+      "a": 25,
       "b": 11,
       "slot": 630,
       "r": null
@@ -488,8 +455,8 @@
       "cat": "Prebenjamín mixto",
       "field": 4,
       "phase": "Exhibición",
-      "a": 29,
-      "b": 30,
+      "a": 28,
+      "b": 29,
       "slot": 645,
       "r": null
     },
@@ -498,7 +465,7 @@
       "field": 1,
       "phase": "Grupo B",
       "a": 2,
-      "b": 20,
+      "b": 19,
       "slot": 645,
       "r": null
     },
@@ -515,7 +482,7 @@
       "cat": "Alevín femenino",
       "field": 3,
       "phase": "Grupo B",
-      "a": 19,
+      "a": 18,
       "b": 14,
       "slot": 645,
       "r": null
@@ -524,7 +491,7 @@
       "cat": "Alevín masculino",
       "field": 3,
       "phase": "Grupo A",
-      "a": 25,
+      "a": 24,
       "b": 12,
       "slot": 660,
       "r": null
@@ -542,7 +509,7 @@
       "cat": "Alevín femenino",
       "field": 4,
       "phase": "Grupo A",
-      "a": 28,
+      "a": 27,
       "b": 13,
       "slot": 660,
       "r": null
@@ -551,8 +518,8 @@
       "cat": "Alevín femenino",
       "field": 1,
       "phase": "Grupo A",
-      "a": 18,
-      "b": 22,
+      "a": 17,
+      "b": 21,
       "slot": 660,
       "r": null
     },
@@ -733,7 +700,7 @@
       "j": 1,
       "rows": [
         {
-          "i": 23,
+          "i": 22,
           "p": 0,
           "w": 0,
           "f": 0,
@@ -747,7 +714,7 @@
           "c": 0
         },
         {
-          "i": 20,
+          "i": 19,
           "p": 0,
           "w": 0,
           "f": 0,
@@ -776,7 +743,7 @@
           "c": 0
         },
         {
-          "i": 21,
+          "i": 20,
           "p": 0,
           "w": 0,
           "f": 0,
@@ -791,7 +758,7 @@
       "j": 0,
       "rows": [
         {
-          "i": 24,
+          "i": 23,
           "p": 0,
           "w": 0,
           "f": 0,
@@ -849,14 +816,7 @@
       "j": 0,
       "rows": [
         {
-          "i": 16,
-          "p": 0,
-          "w": 0,
-          "f": 0,
-          "c": 0
-        },
-        {
-          "i": 25,
+          "i": 24,
           "p": 0,
           "w": 0,
           "f": 0,
@@ -885,14 +845,14 @@
       "j": 1,
       "rows": [
         {
-          "i": 17,
+          "i": 16,
           "p": 0,
           "w": 0,
           "f": 0,
           "c": 0
         },
         {
-          "i": 26,
+          "i": 25,
           "p": 0,
           "w": 0,
           "f": 0,
@@ -906,7 +866,7 @@
           "c": 0
         },
         {
-          "i": 31,
+          "i": 30,
           "p": 0,
           "w": 0,
           "f": 0,
@@ -921,14 +881,14 @@
       "j": 0,
       "rows": [
         {
-          "i": 18,
+          "i": 17,
           "p": 0,
           "w": 0,
           "f": 0,
           "c": 0
         },
         {
-          "i": 28,
+          "i": 27,
           "p": 0,
           "w": 0,
           "f": 0,
@@ -942,7 +902,7 @@
           "c": 0
         },
         {
-          "i": 22,
+          "i": 21,
           "p": 0,
           "w": 0,
           "f": 0,
@@ -957,14 +917,14 @@
       "j": 1,
       "rows": [
         {
-          "i": 19,
+          "i": 18,
           "p": 0,
           "w": 0,
           "f": 0,
           "c": 0
         },
         {
-          "i": 27,
+          "i": 26,
           "p": 0,
           "w": 0,
           "f": 0,
