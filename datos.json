@@ -4,7 +4,7 @@
     "date": "2026-12-19",
     "town": "Buñuel"
   },
-  "updated": "2026-12-19T10:35:59.702Z",
+  "updated": "2026-12-19T11:16:22.558Z",
   "teams": [
     {
       "name": "Los Multiclásicos",
@@ -711,7 +711,12 @@
       "slot": 720,
       "x": "1.º A",
       "y": "1.º B",
-      "r": null
+      "r": {
+        "a": 3,
+        "b": 2,
+        "ta": null,
+        "tb": null
+      }
     },
     {
       "cat": "Benjamín masculino",
@@ -728,7 +733,7 @@
       "cat": "Benjamín masculino",
       "field": 1,
       "phase": "Final",
-      "a": null,
+      "a": 1,
       "b": null,
       "slot": 765,
       "x": "Ganador semifinal 1",
@@ -744,7 +749,12 @@
       "slot": 720,
       "x": "1.º A",
       "y": "2.º B",
-      "r": null
+      "r": {
+        "a": 1,
+        "b": 1,
+        "ta": 2,
+        "tb": 3
+      }
     },
     {
       "cat": "Benjamín femenino",
@@ -761,7 +771,7 @@
       "cat": "Benjamín femenino",
       "field": 2,
       "phase": "Final",
-      "a": null,
+      "a": 9,
       "b": null,
       "slot": 765,
       "x": "Ganador semifinal 1",
@@ -777,7 +787,12 @@
       "slot": 720,
       "x": "1.º A",
       "y": "2.º B",
-      "r": null
+      "r": {
+        "a": 3,
+        "b": 2,
+        "ta": null,
+        "tb": null
+      }
     },
     {
       "cat": "Alevín masculino",
@@ -794,7 +809,7 @@
       "cat": "Alevín masculino",
       "field": 3,
       "phase": "Final",
-      "a": null,
+      "a": 24,
       "b": null,
       "slot": 765,
       "x": "Ganador semifinal 1",
@@ -810,7 +825,12 @@
       "slot": 720,
       "x": "1.º A",
       "y": "2.º B",
-      "r": null
+      "r": {
+        "a": 4,
+        "b": 1,
+        "ta": null,
+        "tb": null
+      }
     },
     {
       "cat": "Alevín femenino",
@@ -827,7 +847,7 @@
       "cat": "Alevín femenino",
       "field": 4,
       "phase": "Final",
-      "a": null,
+      "a": 21,
       "b": null,
       "slot": 765,
       "x": "Ganador semifinal 1",
