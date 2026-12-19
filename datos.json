@@ -4,7 +4,7 @@
     "date": "2026-12-19",
     "town": "Buñuel"
   },
-  "updated": "2026-12-19T11:16:22.558Z",
+  "updated": "2026-12-19T11:33:57.992Z",
   "teams": [
     {
       "name": "Los Multiclásicos",
@@ -727,14 +727,19 @@
       "slot": 735,
       "x": "1.º C",
       "y": "Mejor 2.º",
-      "r": null
+      "r": {
+        "a": 2,
+        "b": 2,
+        "ta": 5,
+        "tb": 4
+      }
     },
     {
       "cat": "Benjamín masculino",
       "field": 1,
       "phase": "Final",
       "a": 1,
-      "b": null,
+      "b": 3,
       "slot": 765,
       "x": "Ganador semifinal 1",
       "y": "Ganador semifinal 2",
@@ -765,14 +770,19 @@
       "slot": 735,
       "x": "1.º B",
       "y": "2.º A",
-      "r": null
+      "r": {
+        "a": 7,
+        "b": 1,
+        "ta": null,
+        "tb": null
+      }
     },
     {
       "cat": "Benjamín femenino",
       "field": 2,
       "phase": "Final",
       "a": 9,
-      "b": null,
+      "b": 5,
       "slot": 765,
       "x": "Ganador semifinal 1",
       "y": "Ganador semifinal 2",
@@ -803,14 +813,19 @@
       "slot": 735,
       "x": "1.º B",
       "y": "2.º A",
-      "r": null
+      "r": {
+        "a": 3,
+        "b": 8,
+        "ta": null,
+        "tb": null
+      }
     },
     {
       "cat": "Alevín masculino",
       "field": 3,
       "phase": "Final",
       "a": 24,
-      "b": null,
+      "b": 10,
       "slot": 765,
       "x": "Ganador semifinal 1",
       "y": "Ganador semifinal 2",
@@ -841,14 +856,19 @@
       "slot": 735,
       "x": "1.º B",
       "y": "2.º A",
-      "r": null
+      "r": {
+        "a": 1,
+        "b": 7,
+        "ta": null,
+        "tb": null
+      }
     },
     {
       "cat": "Alevín femenino",
       "field": 4,
       "phase": "Final",
       "a": 21,
-      "b": null,
+      "b": 13,
       "slot": 765,
       "x": "Ganador semifinal 1",
       "y": "Ganador semifinal 2",
