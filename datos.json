@@ -4,7 +4,7 @@
     "date": "2026-12-19",
     "town": "Buñuel"
   },
-  "updated": "2026-12-19T10:06:46.782Z",
+  "updated": "2026-12-19T10:21:08.701Z",
   "teams": [
     {
       "name": "Los Multiclásicos",
@@ -639,7 +639,12 @@
       "a": 24,
       "b": 12,
       "slot": 660,
-      "r": null
+      "r": {
+        "a": 4,
+        "b": 4,
+        "ta": 1,
+        "tb": 0
+      }
     },
     {
       "cat": "Benjamín femenino",
@@ -648,7 +653,12 @@
       "a": 6,
       "b": 8,
       "slot": 660,
-      "r": null
+      "r": {
+        "a": 3,
+        "b": 0,
+        "ta": null,
+        "tb": null
+      }
     },
     {
       "cat": "Alevín femenino",
@@ -657,7 +667,12 @@
       "a": 27,
       "b": 13,
       "slot": 660,
-      "r": null
+      "r": {
+        "a": 1,
+        "b": 4,
+        "ta": null,
+        "tb": null
+      }
     },
     {
       "cat": "Alevín femenino",
@@ -666,7 +681,12 @@
       "a": 17,
       "b": 21,
       "slot": 660,
-      "r": null
+      "r": {
+        "a": 1,
+        "b": 2,
+        "ta": null,
+        "tb": null
+      }
     },
     {
       "cat": "Benjamín masculino",
@@ -714,8 +734,8 @@
       "cat": "Benjamín femenino",
       "field": 2,
       "phase": "Semifinal 1",
-      "a": null,
-      "b": null,
+      "a": 6,
+      "b": 9,
       "slot": 720,
       "x": "1.º A",
       "y": "2.º B",
@@ -725,8 +745,8 @@
       "cat": "Benjamín femenino",
       "field": 2,
       "phase": "Semifinal 2",
-      "a": null,
-      "b": null,
+      "a": 5,
+      "b": 8,
       "slot": 735,
       "x": "1.º B",
       "y": "2.º A",
@@ -747,8 +767,8 @@
       "cat": "Alevín masculino",
       "field": 3,
       "phase": "Semifinal 1",
-      "a": null,
-      "b": null,
+      "a": 24,
+      "b": 16,
       "slot": 720,
       "x": "1.º A",
       "y": "2.º B",
@@ -758,8 +778,8 @@
       "cat": "Alevín masculino",
       "field": 3,
       "phase": "Semifinal 2",
-      "a": null,
-      "b": null,
+      "a": 25,
+      "b": 10,
       "slot": 735,
       "x": "1.º B",
       "y": "2.º A",
@@ -780,8 +800,8 @@
       "cat": "Alevín femenino",
       "field": 4,
       "phase": "Semifinal 1",
-      "a": null,
-      "b": null,
+      "a": 21,
+      "b": 18,
       "slot": 720,
       "x": "1.º A",
       "y": "2.º B",
@@ -791,8 +811,8 @@
       "cat": "Alevín femenino",
       "field": 4,
       "phase": "Semifinal 2",
-      "a": null,
-      "b": null,
+      "a": 26,
+      "b": 13,
       "slot": 735,
       "x": "1.º B",
       "y": "2.º A",
@@ -904,17 +924,17 @@
       "rows": [
         {
           "i": 6,
-          "p": 1,
-          "w": 1,
-          "f": 7,
+          "p": 2,
+          "w": 2,
+          "f": 10,
           "c": 0
         },
         {
           "i": 8,
-          "p": 1,
+          "p": 2,
           "w": 1,
           "f": 3,
-          "c": 1
+          "c": 4
         },
         {
           "i": 23,
@@ -924,7 +944,7 @@
           "c": 10
         }
       ],
-      "ready": false,
+      "ready": true,
       "tied": false
     },
     {
@@ -962,10 +982,10 @@
       "rows": [
         {
           "i": 24,
-          "p": 1,
-          "w": 1,
-          "f": 3,
-          "c": 2
+          "p": 2,
+          "w": 2,
+          "f": 7,
+          "c": 6
         },
         {
           "i": 10,
@@ -976,13 +996,13 @@
         },
         {
           "i": 12,
-          "p": 1,
+          "p": 2,
           "w": 0,
-          "f": 3,
-          "c": 5
+          "f": 7,
+          "c": 9
         }
       ],
-      "ready": false,
+      "ready": true,
       "tied": false
     },
     {
@@ -1027,34 +1047,34 @@
       "rows": [
         {
           "i": 21,
-          "p": 2,
-          "w": 2,
-          "f": 14,
-          "c": 3
+          "p": 3,
+          "w": 3,
+          "f": 16,
+          "c": 4
         },
         {
           "i": 13,
-          "p": 2,
-          "w": 1,
-          "f": 11,
-          "c": 6
+          "p": 3,
+          "w": 2,
+          "f": 15,
+          "c": 7
         },
         {
           "i": 17,
-          "p": 2,
+          "p": 3,
           "w": 1,
-          "f": 4,
-          "c": 9
+          "f": 5,
+          "c": 11
         },
         {
           "i": 27,
-          "p": 2,
+          "p": 3,
           "w": 0,
-          "f": 1,
-          "c": 12
+          "f": 2,
+          "c": 16
         }
       ],
-      "ready": false,
+      "ready": true,
       "tied": false
     },
     {
