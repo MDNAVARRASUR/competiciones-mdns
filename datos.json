@@ -4,7 +4,7 @@
     "date": "2026-12-19",
     "town": "Buñuel"
   },
-  "updated": "2026-12-19T10:21:08.701Z",
+  "updated": "2026-12-19T10:35:59.702Z",
   "teams": [
     {
       "name": "Los Multiclásicos",
@@ -695,14 +695,19 @@
       "a": 15,
       "b": 4,
       "slot": 675,
-      "r": null
+      "r": {
+        "a": 1,
+        "b": 1,
+        "ta": 1,
+        "tb": 2
+      }
     },
     {
       "cat": "Benjamín masculino",
       "field": 1,
       "phase": "Semifinal 1",
-      "a": null,
-      "b": null,
+      "a": 1,
+      "b": 19,
       "slot": 720,
       "x": "1.º A",
       "y": "1.º B",
@@ -712,8 +717,8 @@
       "cat": "Benjamín masculino",
       "field": 1,
       "phase": "Semifinal 2",
-      "a": null,
-      "b": null,
+      "a": 3,
+      "b": 2,
       "slot": 735,
       "x": "1.º C",
       "y": "Mejor 2.º",
@@ -843,21 +848,21 @@
           "c": 0
         },
         {
-          "i": 15,
-          "p": 1,
-          "w": 0,
-          "f": 0,
-          "c": 6
+          "i": 4,
+          "p": 2,
+          "w": 1,
+          "f": 1,
+          "c": 9
         },
         {
-          "i": 4,
-          "p": 1,
+          "i": 15,
+          "p": 2,
           "w": 0,
-          "f": 0,
-          "c": 8
+          "f": 1,
+          "c": 7
         }
       ],
-      "ready": false,
+      "ready": true,
       "tied": false
     },
     {
@@ -1107,5 +1112,36 @@
       "tied": false
     }
   ],
-  "seconds": []
+  "seconds": [
+    {
+      "cat": "Benjamín masculino",
+      "rows": [
+        {
+          "i": 2,
+          "p": 2,
+          "w": 1,
+          "f": 7,
+          "c": 2,
+          "j": 1
+        },
+        {
+          "i": 20,
+          "p": 2,
+          "w": 1,
+          "f": 4,
+          "c": 3,
+          "j": 2
+        },
+        {
+          "i": 4,
+          "p": 2,
+          "w": 1,
+          "f": 1,
+          "c": 9,
+          "j": 0
+        }
+      ],
+      "best": 2
+    }
+  ]
 }
